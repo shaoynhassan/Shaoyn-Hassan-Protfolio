@@ -5,7 +5,7 @@ import img from '../assets/1762852441164.jpg';
 
 const HeroSection = () => {
   return (
-    <section id="about" className="w-11/12 mx-auto flex flex-col-reverse md:flex-row gap-10 items-center">
+    <section id="about" className="w-9/12 mx-auto flex flex-col-reverse md:flex-row gap-10 items-center">
       <div className="max-w-4xl w-full text-center md:text-left pt-1 lg:pt-10 ">
         {/* Greeting */}
         <h1 className="text-3xl sm:text-5xl md:text-6xl font-bold text-white mb-2 leading-tight">
